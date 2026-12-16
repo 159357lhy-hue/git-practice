@@ -1,7 +1,7 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello, Git!" << std::endl;
+    std::cout << "Hello from feature branch!" << std::endl;
     return 0;
 }
 // v2: update test
